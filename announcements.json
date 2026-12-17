@@ -1,0 +1,14 @@
+{
+  "product": "com.agriplus.app",
+  "publishedAt": "2026-12-18T04:56:27Z",
+  "expiresAt": "2027-03-18T04:56:27Z",
+  "items": [
+    {
+      "id": "welcome-1",
+      "title": "أهلاً بك في Agri Plus",
+      "body": "هنا تصلك إعلانات الشركة وإشعارات التحديث.",
+      "date": "2026-12-18"
+    }
+  ],
+  "signature": "Pg2lASiBGMsnUe7D36Hv8D3NRInoSVIG3bGypKidGdrwT+ztEwNU9Qk2L/rBP9sCbm1s5hlqmJtPR8wS2ukrDw=="
+}
