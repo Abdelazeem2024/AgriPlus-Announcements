@@ -1,15 +1,14 @@
 {
   "product": "com.agriplus.app",
-  "publishedAt": "2026-12-19T20:46:15Z",
-  "expiresAt": "2027-03-19T20:46:15Z",
+  "publishedAt": "2026-12-21T21:54:51Z",
+  "expiresAt": "2027-03-21T21:54:51Z",
   "items": [
     {
-      "id": "announce-20261219-124615",
-      "title": "منتج جديد",
-      "body": "اجري بلس",
-      "date": "2026-12-19",
-      "imageUrl": "https://abdelazeem2024.github.io/AgriPlus-Announcements/announce-20261219-124615.jpg"
+      "id": "announce-20261221-135451",
+      "title": "اجري بلس",
+      "body": "ادارة ذكية ونمو مستمر",
+      "date": "2026-12-21"
     }
   ],
-  "signature": "grLJB1xC4hNuBAe2Uc6/8ChyrNuLM3gkRy0292ae13XypeAsrLNt9wZmMI4a5hyNh4IBGZkhuMVuIrSv4LKOCQ=="
+  "signature": "xO9M8xzmEjo7gYg+MkGEb9rQmpjrevDJUh5ZbOfIw42htK9sR+MBklsNJ2aEOExt0In2Q7df4Yr1n9lR/bIjBw=="
 }
